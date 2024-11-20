@@ -1,6 +1,6 @@
 # System Requirements and Usage
 
-- Requires: (1) Windows 10 x64 or later, (2) Activated MS Office 2016 or above, or Microsoft 365, (3) Microsoft Edge with WebView2 Runtime. 
+- Requires: (1) Windows 10 x64 or later, (2) Activated MS Office 2016 or later, or Microsoft 365, (3) WebView2 Runtime. 
 
 - Extract all files into one folder and double-click COMIGHT.EXE to run. If the system prompts you to install the .NET Framework, follow the instructions.
 
@@ -56,7 +56,6 @@
 
 - **Split into Worksheets:** Same as above, but the split worksheets are stored in different worksheets within a new workbook. The worksheet names are derived from the values in the split column. The number of worksheets cannot exceed 255.
 
-
 ### **Compare Excel Worksheets**
 
 - Compares data with identical record keys and column fields between a starting data worksheet and an ending data worksheet, listing the differences (and calculating the percentage change for numerical data). The starting and ending data worksheets must be in different workbooks and be the first worksheet in their respective workbooks. Records must be unique (no duplicate record keys).
@@ -69,7 +68,7 @@
 
 ### **Batch Format Word Documents**
 
-- Formats Word documents according to Chinese government document standards.
+- Formats Word documents in official styles and adds outline structures.
 
   - **Source file format requirements:** The title is at the beginning of the document (if there are multiple articles in the same document, each article must start on a new page, separated from the previous article by a page break or section break). The body text is separated from the title by at least one blank line. Heading numbers shall be presented in the format as follows: 
     
