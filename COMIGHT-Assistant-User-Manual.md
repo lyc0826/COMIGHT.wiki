@@ -3,7 +3,7 @@
 
 COMIGHT Assistant is a productivity tool offering a wide range of functions to streamline office work and automate repetitive tasks, including batch processing of Excel worksheets, formatting Word documents, and managing files and folders. It aims to help office professionals to boost their productivity and efficiency.
 
-Key features include merging and splitting Excel worksheets, comparing data, formatting Word documents to official standards, and converting file types. The tool also provides utilities like creating name cards, making file lists, and batch folder creation. Additionally, a unique built-in browser allows easy copying of text from web pages without manual selection. 
+Key features include merging and splitting Excel worksheets, comparing data, formatting Word documents to official standards, and converting file types. The tool also provides utilities like creating place cards, making file lists, and batch folder creation. Additionally, a unique built-in browser allows easy copying of text from web pages without manual selection. 
 
 # System Requirements and Usage
 
@@ -108,13 +108,13 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
   - **Documents with columns, complex tables, or mixed text and images are not applicable!**
 
-#### **Convert Markdown into Word**
+### **Convert Markdown into Word**
 
 - Converts Markdown text into Word documents, keeping formats and styles as the original. If there are tables in the document, the tables will be extracted into Excel worksheets in the meantime.
 
   - **The Pandoc application (https://github.com/jgm/pandoc) is necessary for this function. The path of Pandoc executable file shall be set correctly in the Settings.**
  
-#### **Export Document Table into Word Document**
+### **Export Document Table into Word Document**
 
 - Exports the contents of a document table into a Word document, automatically numbers headings at all levels, and formats them in conformity with official document standards.
 
@@ -156,7 +156,7 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - Repairs problematic Word documents that show weird styles and cannot be formatted correctly.
 
-#### **Create File List**
+### **Create File List**
 
 - Creates a list of all subfolders and files within a specified folder path, including hyperlinks, subpaths, file/folder names, types, and creation times.
 
