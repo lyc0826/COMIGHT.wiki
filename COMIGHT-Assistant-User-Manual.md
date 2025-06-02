@@ -66,6 +66,10 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - **Adjust Worksheet Format for Printing:** Automatically adjusts borders, fonts, line breaks, column widths, row heights, and page layout based on the worksheet content for optimal printing.
 
+### **Batch Extract Tables From Word**
+  
+- Extract tables in word documents and save them into Excel workbooks.
+
 ### **Split Excel Worksheet**
 
 - **Split into Workbooks:** Splits worksheets into separate workbooks based on the values in a specified column. The worksheets must have the same structure.
@@ -107,10 +111,6 @@ Key features include merging and splitting Excel worksheets, comparing data, for
   - The signature shall be separated from the body text by at least one blank line, with the organization's/person's name above (can be multiple, arranged vertically), and the date below. For Chinese documents, the date format shall be "YYYY年MM月DD日".
 
   - **Documents with columns, complex tables, or mixed text and images are not applicable!**
-
-### **Batch Extract Tables From Word**
-  
-  - Extract tables in word documents and save them into Excel workbooks.
 
 ### **Convert Markdown into Word**
 
