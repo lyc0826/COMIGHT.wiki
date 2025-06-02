@@ -40,10 +40,6 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 ## Table
 
-### **Batch Unhide Excel Worksheets**
-
-- Make all hidden worksheets visible in all selected workbooks.
-
 ### **Batch Process Excel Worksheets**
 
 - **Merge Records:** Vertically merges records from multiple worksheets with the same header to create a summary sheet.
@@ -69,6 +65,10 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 ### **Batch Extract Tables From Word**
   
 - Extract tables in word documents and save them into Excel workbooks.
+
+### **Batch Unhide Excel Worksheets**
+
+- Make all hidden worksheets visible in all selected workbooks.
 
 ### **Split Excel Worksheet**
 
