@@ -62,21 +62,24 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - **Adjust Worksheet Format for Printing:** Automatically adjusts borders, fonts, line breaks, column widths, row heights, and page layout based on the worksheet content for optimal printing.
 
+### **Batch Disassemble Excel Workbook**
+
+- **Split by a Column into Workbooks:** Splits worksheets into separate workbooks based on the values in a specified column. The worksheets must have the same structure.
+
+  - Example: A student roster worksheet contains class information in column B (Class 1, Class 2, Class 3). Splitting by column B creates separate roster worksheets for each class, each stored in a different workbook.
+
+- **Split by a Column into Worksheets:** Same as above, but the split worksheets are stored in different worksheets within a new workbook. The worksheet names are derived from the values in the split column.
 ### **Batch Extract Tables From Word**
+
+- **Disassemble Workbooks:** Extract the worksheets of a workbook into separate workbooks.
   
-- Extract tables in word documents and save them into Excel workbooks.
+- **Batch Extract Tables from Word:** Extract tables in word documents and save them into Excel workbooks.
 
 ### **Batch Unhide Excel Worksheets**
 
 - Make all hidden worksheets visible in all selected workbooks.
 
-### **Split Excel Worksheet**
 
-- **Split into Workbooks:** Splits worksheets into separate workbooks based on the values in a specified column. The worksheets must have the same structure.
-
-  - Example: A student roster worksheet contains class information in column B (Class 1, Class 2, Class 3). Splitting by column B creates separate roster worksheets for each class, each stored in a different workbook.
-
-- **Split into Worksheets:** Same as above, but the split worksheets are stored in different worksheets within a new workbook. The worksheet names are derived from the values in the split column.
 
 ### **Compare Excel Worksheets**
 
