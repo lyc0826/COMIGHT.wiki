@@ -68,9 +68,9 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
   - Example: A student roster worksheet contains class information in column B (Class 1, Class 2, Class 3). Splitting by column B creates separate roster worksheets for each class, each stored in a different workbook.
 
-- **Split by a Column into Worksheets:** Same as above, but the split worksheets are stored in different worksheets within a new workbook. The worksheet names are derived from the values in the split column.
+- **Split by a Column into Worksheets:** Same as above, but the split data are stored in different worksheets within a new workbook. 
 
-- **Disassemble Workbooks:** Extract the worksheets of a workbook into separate workbooks.
+- **Disassemble Workbooks:** Disperse the worksheets of a workbook into separate workbooks.
   
 ### **Batch Extract Tables from Word** 
 
