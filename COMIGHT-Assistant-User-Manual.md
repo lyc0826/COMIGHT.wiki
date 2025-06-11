@@ -62,7 +62,7 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - **Adjust Worksheet Format for Printing:** Automatically adjusts borders, fonts, line breaks, column widths, row heights, and page layout based on the worksheet content for optimal printing.
 
-### **Batch Disassemble Excel Workbook**
+### **Batch Disassemble/Assemble Excel Workbook**
 
 - **Split by a Column into Workbooks:** Splits worksheets into separate workbooks based on the values in a specified column. The worksheets must have the same structure.
 
@@ -71,6 +71,8 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 - **Split by a Column into Worksheets:** Same as above, but the split data are stored in different worksheets within a new workbook. 
 
 - **Disassemble Workbooks:** Disperse the worksheets of a workbook into separate workbooks.
+
+- **Assemble Workbooks:** Collect all the worksheets in different workbooks into one workbook. 
   
 ### **Batch Extract Tables from Word** 
 
@@ -181,3 +183,7 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 - This browser allows you to directly copy entire paragraphs of text from most web pages without having to drag the mouse and hold the Shift key to select and copy. Copied text does not contain any markdown symbols or HTML tags, and is free of blank lines or white spaces before or after each paragraph.
 
 - Move the mouse pointer over the text. When a light green border appears around the text block, double-click the mouse. The border will briefly turn pink, indicating that the text has been copied. The "Websites.json" file in the program's folder contains website addresses that are automatically loaded into the browser's dropdown menu upon startup. You can edit this file as needed.
+
+### Remove Markdown Marks in Copied Text
+
+- Remove all Markdown marks in the text copied to the clipboard, and then write the cleaned text back to the clipboard.
