@@ -112,8 +112,6 @@ COMIGHT助手是一款提高生产力的工具，提供广泛的功能以简化�
 
 - 将Markdown文本转换为Word文档，保持原有格式和样式。如果文档中有表格，表格将同时提取到Excel工作表中。
 
-  - **此功能需要Pandoc应用程序 (https://github.com/jgm/pandoc)。Pandoc可执行文件的路径应在设置中正确设置。**
-
 ### **批量提取Word文档表格**
 
 - 将Word文档中的表格提取出来并保存到Excel工作簿中。
