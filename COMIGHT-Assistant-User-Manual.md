@@ -26,10 +26,6 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 ### **Settings** 
 - Sets parameters for this application.
 
-### **System Info**
-
-- Shows the system infomation of the current computer. The system information can be exported to an Excel workbook.
-
 ### **Help** 
 
 - Opens this user manual.
@@ -56,13 +52,9 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - **Convert Textual Numbers into Numberic:** Converts textual numbers in specified cell ranges across multiple worksheets into numberic.
 
-- **Copy Formulas to Multiple Worksheets:** Copies a formulas from a specified range in a template worksheet to multiple target worksheets. The formulas to be copied must be located in the first worksheet (template worksheet) of the template workbook.
-
-  - Example: A template worksheet has the sum formula "=SUM(A2:D2)" in cell E2, "=SUM(A3:D3)" in E3, and "=SUM(A4:D4)" in E4. This function copies the formulas from the E2:E4 range to multiple target worksheets.
-
 - **Adjust Worksheet Format for Printing:** Automatically adjusts borders, fonts, line breaks, column widths, row heights, and page layout based on the worksheet content for optimal printing.
 
-### **Batch Disassemble/Assemble Excel Workbook**
+### **Batch Disassemble Excel Workbook**
 
 - **Split by a Column into Workbooks:** Splits worksheets into separate workbooks based on the values in a specified column. The worksheets must have the same structure.
 
@@ -70,14 +62,8 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - **Split by a Column into Worksheets:** Same as above, but the split data are stored in different worksheets within a new workbook. 
 
-- **Disassemble Workbooks:** Disperse the worksheets of a workbook into separate workbooks.
-
-- **Assemble Workbooks:** Collect all the worksheets in different workbooks into one workbook. 
+- **Disassemble by Worksheets:** Disperse the worksheets of a workbook into separate workbooks.
   
-### **Batch Extract Tables from Word** 
-
-- Extract tables in word documents and save them into Excel workbooks.
-
 ### **Batch Unhide Excel Worksheets**
 
 - Make all hidden worksheets visible in all selected workbooks.
@@ -87,6 +73,18 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 - Compares data with identical record keys and column fields between starting data worksheets and ending data worksheets, listing the differences (and calculating the percentage change for numerical data). The starting and ending data worksheets must have the same structure, and be arranged in the same sequence in two workbooks. Records must be unique (no duplicate record keys).
 
 ## Document
+
+### **Convert Markdown into Word**
+
+- Converts Markdown text into Word documents, keeping formats and styles as the original. If there are tables in the document, the tables will be extracted into Excel worksheets in the meantime.
+
+### **Batch Extract Tables From Word**
+
+- Extracts tables from Word documents and imports them into Excel workbooks.
+
+### **Merge Data Into Document**
+
+- Merges multiple Word documents and Excel spreadsheets into one document file (txt, pdf) for easy uploading to AI chat clients.
 
 ### **Batch Format Word Documents**
 
@@ -100,90 +98,42 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
   - Heading numbers shall be presented in the formats as follows: 
 
-  | Heading Level | Chinese Heading Number Format | English Heading Number Format |
-  |---|---|---|
-  | 0 | 第一部分 / 第二部分 / 第三部分 ... <br>（“部分” can be replaced with “篇”“章”“节”）| Part 1 / Part 2 / Part 3 ... <br> ("Part" can be replaced with "Chapter" "Section" |
-  | 1 | 一、 / 二、 / 三、... | 1. / 2. / 3. ... (with a space behind) |
-  | 2 | （一） / （二） / （三） ... | 1.1 / 2.1 / 3.1 ... (with a space behind) |
-  | 3 | 1. / 2. / 3. ...| 1.1.1 / 2.1.1 / 3.1.1 ... (with a space behind) |
-  | 4 | (1) / (2) / (3) ... | 1.1.1.1 / 2.1.1.1 / 3.1.1.1 ... (with a space behind) |
-
-  - For English documents, blank lines shall be placed between different levels of headings, between a heading and its body paragraph, and between paragraphs.
+  | Heading Level | Chinese Heading Number Format |
+  |---|---|
+  | 0 | 第一部分 / 第二部分 / 第三部分 ... <br>（“部分” can be replaced with “篇”“章”“节”）| 
+  | 1 | 一、 / 二、 / 三、... |
+  | 2 | （一） / （二） / （三） ... |
+  | 3 | 1. / 2. / 3. ...|
+  | 4 | (1) / (2) / (3) ... |
 
   - Tables shall be separated from its following text by at least one blank line.
 
-  - The signature shall be separated from the body text by at least one blank line, with the organization's/person's name above (can be multiple, arranged vertically), and the date below. For Chinese documents, the date format shall be "YYYY年MM月DD日".
+  - The signature shall be separated from the body text by at least one blank line, with the organization's/person's name above (can be multiple, arranged vertically), and the date below. The date format shall be "YYYY年MM月DD日".
 
   - **Documents with columns, complex tables, or mixed text and images are not applicable!**
 
-### **Convert Markdown into Word**
+### **Batch Repair Word Documents**
 
-- Converts Markdown text into Word documents, keeping formats and styles as the original. If there are tables in the document, the tables will be extracted into Excel worksheets in the meantime.
-
-  - **The Pandoc application (https://github.com/jgm/pandoc) is necessary for this function. The path of Pandoc executable file shall be set correctly in the Settings.**
- 
-### **Export Document Table into Word Document**
-
-- Exports the contents of a document table into a Word document, automatically numbers headings at all levels, and formats them in conformity with official document standards.
-
-- Requirements of the document table:
-
-  - A document table template is provided with this program, with instructions for filling it in. The "Text" column in the "Title" worksheet and the "Heading Level" and "Text" columns in the "Body" worksheet are mandatory and serve as the source of the output document content; the other columns are optional for notes, filtering, etc. 
-
-  - "Heading Level" shall be selected from the dropdown box, within the options of "Lv0", "Lv1", "Lv2", "Lv3", "Lv4", "Enum.", "Itm.", "Immed.", respectively. In the exported document, heading numbers will be presented in the formats as follows: 
-
-    | Heading Level | Chinese Heading Number Format | English Heading Number Format |
-    |---|---|---|
-    | Lv0 | 第一部分 / 第二部分 / 第三部分 ... | Part 1 / Part 2 / Part 3 ... |
-    | Lv1 | 一、 / 二、 / 三、 ... | 1. / 2. / 3. ... |
-    | Lv2 | （一） / （二） / （三） ... | 1.1 / 2.1 / 3.1 ... |
-    | Lv3 | 1. / 2. / 3. ...| 1.1.1 / 2.1.1 / 3.1.1 ... |
-    | Lv4 | (1) / (2) / (3) ... | 1.1.1.1 / 2.1.1.1 / 3.1.1.1 ... |
-    | Enum. | 一是 / 二是 / 三是 ... | N.A. |
-    | Itm. | 第一条 / 第二条 / 第三条 ... | N.A. |
-
-  - The "Immed." stands for "Immediately following the above paragraph", which means the corresponding text will be deemed as a part of the above paragraph (as a whole, instead of a new paragraph).
-  
-  - **None of the 2 worksheets can be renamed, deleted, or have their column structure changed. Any rows that are hidden or filtered out will not be exported.**
-
-### **Import Text into Document Table**
-
-- Imports the content of the text box in the dialog box into a document table.
-
-### **Merge Data Into Document**
-
-- Merges multiple Word documents and Excel spreadsheets into one document file (txt, pdf) for easy uploading to AI chat clients.
+- Fixes the problematic Word Documents whose styles and formats cannot be adjusted correctly.
 
 ## Tools
 
 ### **Batch Convert Office File Types**
 
-- Batch converts older Excel (.xls), Word (.doc), WPS Spreadsheet (.et), and WPS Document (.wps) files into the current .xlsx and .docx formats.
-
-### **Batch Repair Word Documents**
-
-- Repairs problematic Word documents that show weird styles and cannot be formatted correctly.
+- Converts older Excel (.xls), Word (.doc), WPS Spreadsheet (.et), and WPS Document (.wps) files into .xlsx and .docx formats.
 
 ### **Create File List**
 
 - Creates a list of all subfolders and files within a specified folder path, including hyperlinks, subpaths, file/folder names, types, and creation times.
 
-### **Create Folders**
+### **Batch Create Folders**
 
 - Creates folders based on the folder structure data in an Excel worksheet. Folders are created hierarchically from left to right, with the leftmost folder being the highest level (closest to the root directory) and the rightmost folder being the lowest level (furthest from the root directory). Use the template workbook provided with this application to organize the folder structure data.
 
-### **Create Place Cards**
+### **Batch Create Place Cards**
 
 - Creates place cards (20 x 10 cm) based on the roster data in an Excel worksheet. One item can be split into two lines within a cell. Use the template workbook provided with this application to organize the roster data.
 
-## Web
-
-### **Browser**
-
-- This browser allows you to directly copy entire paragraphs of text from most web pages without having to drag the mouse and hold the Shift key to select and copy. Copied text does not contain any markdown symbols or HTML tags, and is free of blank lines or white spaces before or after each paragraph.
-
-- Move the mouse pointer over the text. When a light green border appears around the text block, double-click the mouse. The border will briefly turn pink, indicating that the text has been copied. The "Websites.json" file in the program's folder contains website addresses that are automatically loaded into the browser's dropdown menu upon startup. You can edit this file as needed.
-
 ### Remove Markdown Marks in Copied Text
 
-- Remove all Markdown marks in the text copied to the clipboard, and then write the cleaned text back to the clipboard.
+- Removes all Markdown marks in the text copied to the clipboard, and then write the cleaned text back to the clipboard.
