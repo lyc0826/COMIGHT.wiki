@@ -68,19 +68,15 @@ Key features include merging and splitting Excel worksheets, comparing data, for
 
 - Make all hidden worksheets visible in all selected workbooks.
 
-### **Compare Excel Worksheets**
+### **Batch Extract Tables From Word**
 
-- Compares data with identical record keys and column fields between starting data worksheets and ending data worksheets, listing the differences (and calculating the percentage change for numerical data). The starting and ending data worksheets must have the same structure, and be arranged in the same sequence in two workbooks. Records must be unique (no duplicate record keys).
+- Extracts tables from Word documents and imports them into Excel workbooks.
 
 ## Document
 
 ### **Convert Markdown into Word**
 
 - Converts Markdown text into Word documents, keeping formats and styles as the original. If there are tables in the document, the tables will be extracted into Excel worksheets in the meantime.
-
-### **Batch Extract Tables From Word**
-
-- Extracts tables from Word documents and imports them into Excel workbooks.
 
 ### **Merge Data Into Document**
 
